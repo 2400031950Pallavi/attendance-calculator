@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/attendance-calculator/static/css/main.e6c13ad2.css",
+    "main.js": "/attendance-calculator/static/js/main.4db710b8.js",
+    "static/js/453.f44d03ec.chunk.js": "/attendance-calculator/static/js/453.f44d03ec.chunk.js",
+    "index.html": "/attendance-calculator/index.html",
+    "main.e6c13ad2.css.map": "/attendance-calculator/static/css/main.e6c13ad2.css.map",
+    "main.4db710b8.js.map": "/attendance-calculator/static/js/main.4db710b8.js.map",
+    "453.f44d03ec.chunk.js.map": "/attendance-calculator/static/js/453.f44d03ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4db710b8.js"
+  ]
+}
